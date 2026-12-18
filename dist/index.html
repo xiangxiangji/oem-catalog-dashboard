@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OEM 样册 · 协作进度</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<section id="oem-brief" aria-label="OEM 样册协作进度">
+<div class="wrap" data-mode="overall">
+<header class="line">
+ <div class="group"><span class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.7"><path d="M4 16V9m6 7V4m6 12V7"/></svg></span><h2>OEM 样册 · 协作进度</h2><span id="state" class="tag" role="status">正在连接飞书</span></div>
+ <div class="group"><select id="weeks" aria-label="统计周" hidden></select><button id="refresh" aria-label="刷新进度" title="刷新进度">↻</button><button class="apply" id="save" hidden>添加看板</button></div>
+</header>
+<div id="notice" role="status">读取 OEM 总表第 1–482 行…</div>
+<form id="setup" hidden style="padding:18px 0">
+ <h3>连接现有 OEM 样册</h3>
+ <p>仅首次添加需要粘贴配置。预览无误后，点击右上角「添加看板」。</p>
+ <textarea id="profile" aria-label="看板配置" rows="5" style="width:100%;padding:12px;border:1px solid #96adcb;border-radius:9px" placeholder="将看板配置文件的内容粘贴到这里。请勿填写密码或密钥。" spellcheck="false" required></textarea>
+ <p id="checkProfile" role="alert"></p><button class="apply" type="submit">读取并预览</button>
+</form>
+<main hidden>
+ <div class="summary" id="summary" aria-live="polite"></div>
+ <div class="next" id="next" aria-label="只差一项的产品"></div>
+ <div id="models" hidden></div>
+ <div class="line heading"><h3>部门进度</h3><div class="switch" role="group" aria-label="切换统计方式"><button data-mode="weekly">本周目标</button><button data-mode="overall" aria-pressed="true">累计填报</button></div></div>
+ <div class="teams" id="teams"></div>
+ <div class="line headrow"><div class="group"><h3 id="name">个人进度</h3><span class="sub" id="scope"></span></div><button id="expand">展开全部事项</button></div>
+ <div class="board"><div class="entry labels" id="labels"></div><div id="rows"></div></div>
+ <div id="targets" hidden></div>
+ <div class="line sub foot"><span id="basis"></span><span id="note"></span></div>
+ <div class="line sub foot"><span id="since"></span><button id="settings">设置每周目标</button></div>
+</main>
+</div>
+</section>
+<script type="module" src="./board.js"></script>
+</body></html>

@@ -1,0 +1,10 @@
+{
+  "name": "oem-catalog-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "output": "dist",
+  "scripts": {
+    "build": "node -e \"require('fs').accessSync('dist/index.html')\""
+  }
+}
